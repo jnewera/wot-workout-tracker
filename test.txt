@@ -1,2 +1,0 @@
-line from main
-line from A
